@@ -1,18 +1,26 @@
 #include<stdio.h>
 int main()
 {
-    int arr[6]={14,27,9,35,18,42};
-    int target=100;
-    int i;
-    for( i=0;i<6;i++)
-    if(arr[i]==target)
+    int a[5]={2,3,4,5,6},n,found=0;
+    int *p=a;
+    printf("Enter the number:");
+    scanf("%d",&n);
+    for(int i=0 ; i<5;i++)
     {
-        printf("number found!\n");
-        break;
+        if(n==p[i])
+        {
+            found=1;
+            printf("Position :%d\n" ,i+1);
+            break;
+        }
     }
-    if( i==6)
-    {
-        printf("number not found!\n");
-    }
-    return 0;
+       if(found==1)
+       {
+       printf("Found\n");
+       }
+       else
+       {
+        printf("Not found\n");
+       }
+       return 0;
 }
